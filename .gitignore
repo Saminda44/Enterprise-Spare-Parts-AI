@@ -1,0 +1,102 @@
+# Environment
+.venv/
+.env
+*.egg-info/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+/dist/
+
+# Data — never commit real data.
+# Every layer, not just the source files: facts/ and marts/ hold real dealer names,
+# part numbers and order values derived from them.
+data/
+
+# MLflow artifacts
+mlruns/
+mlartifacts/
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Mypy cache
+.mypy_cache/
+
+# Ruff cache
+.ruff_cache/
+
+# Pytest cache
+.pytest_cache/
+
+# Coverage
+htmlcov/
+.coverage
+coverage.xml
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Lock files — DO commit these
+# uv.lock — committed
+# poetry.lock — committed
+
+# Background task log files
+api_err.txt
+api_out.txt
+api_new_err.txt
+api_new_out.txt
+fe_err.txt
+fe_out.txt
+frontend/api_err.txt
+frontend/api_out.txt
+frontend/dev_err.txt
+frontend/dev_out.txt
+
+# Server / dev-tool log files
+*.log
+uvicorn.log
+uvicorn_err.log
+vite.log
+
+# Nested repo clone — not a submodule
+spare-parts-api/
+
+# ML training logs
+lightning_logs/
+
+# Knowledge graph — generated, rebuild with `graphify update .`
+graphify-out/
+src/graphify-out/
+.claude/settings.json.graphify-bak
+
+# Archived previous build — kept locally for reference, not published
+legacy/
+
+# Process id files written by the dev servers
+*.pid
+
+# Built static assets (frontend build output lives in frontend/dist, not static/)
+static/
+
+# Playwright ad-hoc test scripts
+frontend/pw_test.js
+
+# Planning dashboard build output and its SSR smoke-test bundle
+frontend/dist-planning/
+frontend/.scratch-ssr/
+
+# Build output and local scratch
+frontend/dist/
+*.png
+!frontend/src/assets/*.png
+server_*.txt
